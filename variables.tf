@@ -22,7 +22,7 @@ EOT
         can(regex("^[0-9a-zA-Z][-0-9a-zA-Z]{0,61}[0-9a-zA-Z]$", v.name))
       )
     ])
-    error_message = "[from validate.AppServiceEnvironmentName: must match ^[0-9a-zA-Z][-0-9a-zA-Z]{0,61}[0-9a-zA-Z]$]"
+    error_message = "may only contain alphanumeric characters and dashes up to 63 characters in length, and must start and end in an alphanumeric"
   }
   validation {
     condition = alltrue([
